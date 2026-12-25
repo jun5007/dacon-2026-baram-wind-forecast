@@ -1,30 +1,42 @@
 # BARAM 2026 Wind Power Forecasting
 
-제3회 풍력발전량 예측 AI 경진대회 — 개인 데이터 과학 경진대회 프로젝트
+**제3회 풍력발전량 예측 AI 경진대회** · 개인 참가 · 코드 아카이브
 
-## Competition results / 공식 성적
+Physics-informed wind features, time-ordered validation and LightGBM ensembles for wind power forecasting.
 
-| 항목 | 결과 |
+[DACON 대회](https://dacon.io/competitions/official/236727/overview/) · [공식 리더보드](https://dacon.io/competitions/official/236727/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
+
+## 30초 요약 / At a glance
+
+| 항목 | 내용 |
 |---|---|
-| 공식 순위 | 43 / 985 (상위 4.4%) |
-| 제출 이력 | 193회 |
-| 점수 | Public 0.65569 / 최종 0.65307 |
+| 공식 순위 | **43/985 (상위 4.4%)** |
+| Public | 76위 · 0.65569 |
+| 최종 점수 | 0.65307 |
+| 제출 기록 | 193회 |
+| 공개 범위 | 코드 아카이브 |
 
-- [DACON 대회 페이지](https://dacon.io/competitions/official/236727/overview/)
-- [DACON 공식 참가 프로필 (리하르)](https://dacon.io/myprofile/538894/competition)
-- 확인 기준: 2026-12-25. 순위는 공식 프로필 기준이며 제출 기록의 Public 점수와 최종 순위는 구분합니다.
+순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
 
-## Approach / 문제 및 실험
+## 문제와 접근 / Method
 
-격자 기상 정보, 풍속·wind shear 기반 물리 파생변수, 시간순 검증 및 LightGBM 앙상블.
+격자 기상 정보·풍속·wind shear 등의 물리 특성을 활용해 발전량을 예측했습니다.
 
-## Repository contents / 구성
+공식 기상/발전량 자료 → 격자별 통계 및 물리 변수 → 시간순 forward validation → LightGBM 다중 seed 앙상블·보정 → 제출 형식 검사
 
-- 단일 재현용 노트북 `BARAM2026_physics_forward_validation_LightGBM.ipynb`
-- `DACON_게시글_제목_및_코드설명.md` — 모델링 설명
+## 코드 및 문서 / Repository guide
 
-## Reproducibility / 재현성
+- [재구성 Notebook](BARAM2026_physics_forward_validation_LightGBM.ipynb)
+- [모델링 설명](DACON_게시글_제목_및_코드설명.md)
 
-공식 open/ 데이터를 별도로 준비해야 합니다. 제공된 노트북은 전체 대회 이력의 모든 버전을 포함하지 않습니다.
+## 실행 안내 / Setup
 
-대회 원본 데이터, 제출 결과 파일, 모델 가중치 및 비밀키는 저장소에 포함하지 않습니다. 코드 공유 및 이용은 대회 규정과 원저작자의 권리를 우선합니다. 별도 오픈소스 라이선스는 지정하지 않았습니다.
+Python 3.10+, numpy, pandas, lightgbm이 필요합니다. 공식 `open/` 폴더를 노트북과 동일한 위치 또는 상위 경로에 준비하고 셀을 순서대로 실행합니다.
+
+## 검증과 한계 / Verification & limitations
+
+Notebook 1개에 저장 출력 없음; 공식 데이터 재실행 및 리더보드 점수 재현은 미검증. 대회 공식 업적 인증서를 확인함.
+
+## 공개 원칙 / Data & licensing
+
+대회 원본 데이터, 제출 CSV·ZIP, 모델 가중치, 개인 경로 및 비밀키는 배포하지 않습니다. 대회 규정과 원저작자의 권리를 우선합니다. 별도 오픈소스 라이선스가 지정되지 않았으며, 공개 열람 가능 여부와 제3자의 이용 허가는 다릅니다.
