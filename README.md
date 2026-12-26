@@ -1,6 +1,6 @@
 # BARAM 2026 Wind Power Forecasting
 
-**제3회 풍력발전량 예측 AI 경진대회** · 개인 참가 · 코드 아카이브
+**제3회 풍력발전량 예측 AI 경진대회 - BARAM 2026** · 개인 참가 · 코드 아카이브
 
 Physics-informed wind features, time-ordered validation and LightGBM ensembles for wind power forecasting.
 
@@ -14,6 +14,7 @@ Physics-informed wind features, time-ordered validation and LightGBM ensembles f
 | Public | 76위 · 0.65569 |
 | 최종 점수 | 0.65307 |
 | 제출 기록 | 193회 |
+| 대회 기간 | 2026.07.06 ~ 2026.08.14 |
 | 공개 범위 | 코드 아카이브 |
 
 순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
