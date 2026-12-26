@@ -4,7 +4,7 @@
 
 Physics-informed wind features, time-ordered validation and LightGBM ensembles for wind power forecasting.
 
-[DACON 대회](https://dacon.io/competitions/official/236727/overview/) · [공식 리더보드](https://dacon.io/competitions/official/236727/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
+[DACON 대회](https://dacon.io/competitions/official/236727/overview/) · [데이터](https://dacon.io/competitions/official/236727/data) · [평가 기준](https://dacon.io/competitions/official/236727/overview/evaluation) · [공식 리더보드](https://dacon.io/competitions/official/236727/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
 
 ## 30초 요약 / At a glance
 
@@ -14,6 +14,7 @@ Physics-informed wind features, time-ordered validation and LightGBM ensembles f
 | Public | 76위 · 0.65569 |
 | 최종 점수 | 0.65307 |
 | 제출 기록 | 193회 |
+| 평가 기준 | 1-NMAE와 정산금획득률. Public 40%, Private 60% ([공식 설명](https://dacon.io/competitions/official/236727/overview/evaluation)) |
 | 대회 기간 | 2026.07.06 ~ 2026.08.14 |
 | 공개 범위 | 코드 아카이브 |
 
