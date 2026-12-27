@@ -16,9 +16,13 @@ Physics-informed wind features, time-ordered validation and LightGBM ensembles f
 | 제출 기록 | 193회 |
 | 평가 기준 | 1-NMAE와 정산금획득률. Public 40%, Private 60% ([공식 설명](https://dacon.io/competitions/official/236727/overview/evaluation)) |
 | 대회 기간 | 2026.07.06 ~ 2026.08.14 |
-| 공개 범위 | 코드 아카이브 |
+| 공개 범위 | 대회 후 정리한 재구성 노트북. 실제 제출 코드는 포함하지 않음 |
 
 순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
+
+> **이 노트북은 대회에 제출한 코드가 아닙니다.** Public 0.65569를 받은 V415의 핵심 아이디어를 공식 데이터만으로 처음부터 학습할 수 있게 대회 후 다시 정리한 버전입니다. 위 점수와 순위는 대회 제출 기록이며, 이 노트북으로 얻은 결과가 아닙니다.
+>
+> The public notebook is a post-competition rewrite of the main ideas, not the submitted code. The scores above come from the competition submissions.
 
 ## 문제와 접근 / Method
 
@@ -30,6 +34,12 @@ Physics-informed wind features, time-ordered validation and LightGBM ensembles f
 
 - [재구성 Notebook](BARAM2026_physics_forward_validation_LightGBM.ipynb)
 - [모델링 설명](DACON_게시글_제목_및_코드설명.md)
+
+| 구분 | 대회 제출본 V415 (비공개) | 공개 노트북 |
+|---|---|---|
+| 기준 예측 | 이전 제출의 예측 파일을 사용 | 공식 데이터로 처음부터 학습 |
+| 그룹 3 보정 | 하반기에 물리 모델 보정량을 제한해 반영 | 같은 아이디어를 다시 구현 |
+| 점수 | Public 0.65569 | 측정하지 않음 |
 
 ## 실행 안내 / Setup
 
