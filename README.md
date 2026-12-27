@@ -28,7 +28,26 @@ Physics-informed wind features, time-ordered validation and LightGBM ensembles f
 
 격자 기상 정보·풍속·wind shear 등의 물리 특성을 활용해 발전량을 예측했습니다.
 
-공식 기상/발전량 자료 → 격자별 통계 및 물리 변수 → 시간순 forward validation → LightGBM 다중 seed 앙상블·보정 → 제출 형식 검사
+아래는 공개 노트북의 처리 과정입니다. / Pipeline of the public notebook:
+
+```mermaid
+flowchart LR
+  A["기상 예보<br/>LDAPS 16격자 · GFS 9격자"] --> B["공간 통계와<br/>물리 변수"]
+  L["발전량<br/>설비용량으로 정규화"] --> C
+  B --> C["2024년 검증<br/>과거로만 학습"]
+  C --> D["LightGBM L1<br/>여러 seed 평균"]
+  D --> E["그룹 3 하반기<br/>물리 보정 제한 반영"]
+  E --> F["제출 형식 검사"]
+```
+
+## 데이터 / Data
+
+| 자료 | 내용 |
+|---|---|
+| 출처 | [DACON 대회 데이터](https://dacon.io/competitions/official/236727/data). 저장소에는 포함하지 않음 |
+| 입력 | LDAPS·GFS 격자 기상 예보 |
+| 정답 | 발전 그룹 3개의 발전량, 2022~2024년. 그룹 3은 2022년 값이 없음 |
+| 예측 대상 | 2025년 발전량 |
 
 ## 코드 및 문서 / Repository guide
 
@@ -48,6 +67,12 @@ Python 3.10+, numpy, pandas, lightgbm이 필요합니다. 공식 `open/` 폴더�
 ## 검증과 한계 / Verification & limitations
 
 Notebook 1개에 저장 출력 없음; 공식 데이터 재실행 및 리더보드 점수 재현은 미검증. 대회 공식 업적 인증서를 확인함.
+
+## 기여와 AI 활용 / Contribution
+
+개인 참가 프로젝트입니다. 대회 중에는 실험 결과를 GPT에 정리해 다음 개선 방향을 검토하고, Codex로 코드 작성과 실험을 함께 진행했습니다. 대회가 끝난 뒤 저장소 문서 정리에는 Claude를 사용했습니다.
+
+Individual entry. GPT was used to review results and plan next steps, and Codex to help write code and run experiments. Claude was used for repository documentation after the competition.
 
 ## 공개 원칙 / Data & licensing
 
