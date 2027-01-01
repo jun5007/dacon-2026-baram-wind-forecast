@@ -1,3 +1,5 @@
+**한국어 / Original** · [English overview](README_EN.md)
+
 # BARAM 2026 Wind Power Forecasting
 
 **제3회 풍력발전량 예측 AI 경진대회 - BARAM 2026** · 개인 참가 · 코드 아카이브
